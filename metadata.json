@@ -1,0 +1,6 @@
+{
+  "name": "Waypoint — Customer Journey Deck",
+  "description": "An interactive 5-card customer journey landing experience where visitors click or swipe through each stage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
